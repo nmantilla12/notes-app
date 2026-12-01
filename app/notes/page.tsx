@@ -1,7 +1,7 @@
 import { getNotes } from "../services/notes"
 
-const Notes = () => {
-  const notes = getNotes()
+const Notes = async () => {
+  const notes = await getNotes()
 
   return (
     <div>
